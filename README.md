@@ -4,10 +4,10 @@
 <h3 align="center">👀 A passionate Machine Learning-Data Scientist</h3>
 
 - 🔭 I’m currently working on:
-- **Master’s Thesis Research: Developing intelligent system solutions.Predictive Modeling & Robotics: Designing algorithms for pattern recognition and autonomous decision-making.**
+- **Master's thesis: _Application of Machine Learning in Insurance_**
 
 - 🌱 I’m currently learning:
-- **Developing a 3D Robot Arm Simulator implementing Forward/Inverse Kinematics as a core project for my MSc in Computer Science, Robotics & Intelligent Systems.**
+- **Building with **Claude** (Anthropic): working towards the Claude certification**
 
 - 💞️ **Open to collaboration.**
 
